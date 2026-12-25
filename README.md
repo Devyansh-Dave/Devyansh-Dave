@@ -38,7 +38,7 @@
       <ul>
         <li>AI-assisted application-security assessments</li>
         <li>Evidence-grounded STRIDE threat modelling</li>
-        <li>Risk scoring, compliance automation, and reporting</li>
+        <li>Risk scoring, automated compliance evidence, and reporting</li>
         <li>Event-driven and serverless AWS platforms</li>
         <li>Developer portals and internal engineering tools</li>
       </ul>
@@ -67,7 +67,7 @@
   <tr>
     <td width="33%" align="center" valign="top">
       <h3>🛡️ KSDP</h3>
-      <p>AI-powered application-security automation combining Confluence, ServiceNow, AWS Bedrock, AgentCore, threat modelling, deterministic scoring, and audit-ready reports.</p>
+      <p>AI-powered application-security automation combining Confluence, ServiceNow, AWS Bedrock, AgentCore, threat modelling, deterministic scoring, automated compliance evidence, review workflows, and audit-ready reports.</p>
     </td>
     <td width="33%" align="center" valign="top">
       <h3>☁️ Cloud Platforms</h3>
@@ -109,6 +109,7 @@
   <img src="https://img.shields.io/badge/Threat_Modeling-253858?style=for-the-badge&logo=shield&logoColor=white" alt="Threat modelling">
   <img src="https://img.shields.io/badge/STRIDE-203040?style=for-the-badge&logo=datadog&logoColor=white" alt="STRIDE">
   <img src="https://img.shields.io/badge/AI_Security-412991?style=for-the-badge&logo=probot&logoColor=white" alt="AI security">
+  <img src="https://img.shields.io/badge/Compliance_Automation-0B3D2E?style=for-the-badge&logo=checkmarx&logoColor=white" alt="Compliance automation">
   <img src="https://img.shields.io/badge/Confluence-172B4D?style=for-the-badge&logo=confluence&logoColor=white" alt="Confluence">
   <img src="https://img.shields.io/badge/ServiceNow-81B5A1?style=for-the-badge&logo=servicenow&logoColor=white" alt="ServiceNow">
 </p>
